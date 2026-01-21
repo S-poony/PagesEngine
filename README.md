@@ -1,5 +1,4 @@
-[![GitHub license](https://img.shields.io/github/license/Nodlik/StPageFlip)](https://github.com/Nodlik/StPageFlip/blob/master/LICENSE) [![npm](https://img.shields.io/npm/v/page-flip)](https://www.npmjs.com/package/page-flip) [![npm](https://img.shields.io/npm/dm/page-flip)](https://npmcharts.com/compare/page-flip?minimal=true) [![](https://img.shields.io/badge/support-buymeacoffee-orange)](https://www.buymeacoffee.com/nndlik)
-Note: this is an up to date fork from St page Flip by nodlik. Go buy him a coffee. I use and vibe maintain this for my app Pages (https://pages.lojkine.art). 
+Note: this is an up to date fork from St page Flip by nodlik. I use and vibe maintain this for my app Pages (https://pages.lojkine.art). 
 
 # Pages Engine
 
